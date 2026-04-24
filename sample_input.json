@@ -1,0 +1,9 @@
+{
+  "events": [
+    { "roundId": "R1", "participant": "Alice", "score": 10 },
+    { "roundId": "R1", "participant": "Bob", "score": 20 },
+    { "roundId": "R1", "participant": "Alice", "score": 10 },
+    { "roundId": "R2", "participant": "Alice", "score": 30 },
+    { "roundId": "R2", "participant": "Bob", "score": 40 }
+  ]
+}
